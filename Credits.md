@@ -9,7 +9,6 @@ Dragon Mounts 2: Bedrock Edition - since v1.0.0
 * [BarracudaATA](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1439594-dragon-mounts-r46-wip) - Original Author of the mod
 
 ## Contributors (2024-Present)
-* [RosieForge](https://www.curseforge.com/members/rosieforge/projects) - Artist; Updated Dragon Keeper textures
 * [Mr Goofy](https://www.curseforge.com/members/mrngda/projects) - Ex- Developer; Old Coder
 
 Honorable Mentions
