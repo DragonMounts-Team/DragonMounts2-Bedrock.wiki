@@ -6,4 +6,4 @@
 
 ## Other Documentation
 * Texture Packs
-* Unofficial Alternatives - Add-ons similar to Dragon Mounts.
+* [Unofficial Alternatives](https://github.com/DragonMounts-Team/DragonMounts2-Bedrock/wiki/Unofficial-Alternatives) - Add-ons similar to Dragon Mounts.
