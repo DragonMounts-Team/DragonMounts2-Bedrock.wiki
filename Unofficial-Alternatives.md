@@ -4,6 +4,7 @@ Add-ons similar to Dragon Mounts on various Minecraft platforms.
 
 | Mod Name | Authors | Links | Platforms | Status | Supports | Creation |
 | --- | --- | --- | --- | --- | --- | --- |
+| Alylica's Dragons | [Alylica](https://mcpedl.com/user/Alylica/) | [MCPEDL](https://mcpedl.com/alylicas-dragons-addon/) | Add-on | Fully Released | 1.21 | February 23, 2023 |
 | Dracomalum | [LegitDragonb0y](https://mcpedl.com/user/legitdragonb0y/) | [MCPEDL](https://mcpedl.com/dracomalum/) | Add-on | Hiatus | 1.19 | May 8, 2020 |
 | Dragon Mounts Addon  | [LegitDragonb0y](https://mcpedl.com/user/legitdragonb0y/) | [MCPEDL](https://mcpedl.com/dragon-mounts-addon-1/) | Add-on | Abandoned | 1.19 | May 30, 2019
 | DRAGONCRAFT Addon | [ROBERTGAMER69](https://mcpedl.com/user/robertgamer69/) | [MCPEDL](https://mcpedl.com/dragoncraft/) | Add-on | Abandoned | 1.19 | May 30, 2019 |
