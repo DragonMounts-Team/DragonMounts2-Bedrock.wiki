@@ -1,5 +1,5 @@
 ## Development Team (2024-Present)
-Dragon Mounts 2: Bedrock Edition - since v1.0.0
+Dragon Mounts 2 - since v1.0.0
 * [Tomanex](https://www.curseforge.com/members/tomanex/projects) - Owner; Artist
 * [SKoala](https://www.curseforge.com/members/jdsk0ala/projects) - Co-Owner; Beta Tester
 * [Grummboy2](https://mcpedl.com/user/grummboy2-productions/) - Developer; Lead Coder
