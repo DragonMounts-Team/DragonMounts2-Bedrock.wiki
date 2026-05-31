@@ -1,6 +1,6 @@
 # Dragons
 
-> All 17 dragons share the same base statistics. What sets them apart is their **breath weapon**, **appearance**, and in some cases unique mechanics found nowhere else in the mod.
+> All 17 dragons share the same base statistics. What sets them apart is their **breath weapon**, **appearance**, and in some cases unique mechanics found nowhere else in the mod. 
 
 ---
 
