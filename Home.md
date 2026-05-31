@@ -43,7 +43,7 @@ Place a **Saddle** on your dragon, then right-click to ride. Press **Jump** to t
 
 ### 5. Gear Up
 
-Shear your dragon with **Diamond Shears** to collect scales, then craft armor, weapons, and tools from them. Use the **Dragon Scepter** while riding to activate breath attacks.
+Shear your dragon with **Diamond Shears** to collect scales, then craft armor, weapons, and tools from them. Use the **Dragon Scepter** while riding to activate breath attacks. 
 
 ---
 
