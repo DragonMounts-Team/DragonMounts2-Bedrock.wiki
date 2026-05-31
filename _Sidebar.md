@@ -3,9 +3,9 @@
 
 **[Home](Home)**
 ---
-- [Navigation](Navigation)
-- [Quick Start](Quick-Start)
-- [Content at a Glance](Content-at-a-Glance)
+- [Navigation](Home)
+- [Quick Start](Home)
+- [Content at a Glance](Home)
 
 **Guide**
 ---
