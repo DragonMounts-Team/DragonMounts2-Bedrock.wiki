@@ -1,6 +1,6 @@
 # Dragons
 
-> All 17 dragons share the same base statistics. What sets them apart is their **breath weapon**, **appearance**, and in some cases unique mechanics found nowhere else in the mod. 
+> All 17 dragons share the same base statistics. What sets them apart is their **breath weapon**, **appearance**, and in some cases unique mechanics found nowhere else in the mod.
 
 ---
 
@@ -42,7 +42,26 @@ Egg (block)  →  break  →  Egg (item)  →  interact until particles  →  Ha
 
 ### Egg Transformation
 
-Place an egg **on top of a specific block** to transform it into a different dragon breed after **5 minutes**.
+Place an egg **on top of a specific block** to transform it into a different dragon breed after **5 minutes**. Any egg can be used as a starting point unless otherwise noted.
+
+| Place the egg on... | Transforms into |
+|---------------------|-----------------|
+| Lava | Fire Dragon Egg |
+| Water | Water Dragon Egg |
+| Snow, Ice, Blue Ice, or Packed Ice | Ice Dragon Egg |
+| Glowstone | Aether Dragon Egg |
+| Magma Block | Nether Dragon Egg |
+| Sculk or Sculk Catalyst | Sculk Dragon Egg |
+| Bone Block | Skeleton Dragon Egg |
+| Mossy Cobblestone or Soul Sand | Zombie Dragon Egg |
+| Terracotta or Sand | Terra Dragon Egg |
+| End Stone | Ender Dragon Egg |
+| Daylight Sensor *(day mode)* | Sunlight Dragon Egg |
+| Inverted Daylight Sensor *(night mode)* | Moonlight Dragon Egg |
+| Bookshelves *(Ender egg only)* | Enchant Dragon Egg |
+
+> [!NOTE]
+> Dark, Storm, and Wither dragon eggs are **not obtainable through transformation**. See their individual entries below.
 
 ### Death and Revival
 
@@ -101,7 +120,7 @@ Each dragon's nest is a structure that generates naturally in the world. Nests c
 | Dragon | Dimension | Biomes |
 |--------|-----------|--------|
 | Aether | Overworld | Almost everywhere *(not Mesa)* |
-| Dark | — | No natural nest |
+| Dark | — | No natural nest, Creative Mode only |
 | Enchant | The End | End biomes |
 | Ender | — | Convert the vanilla Ender Dragon egg |
 | Fire | Overworld | Desert, Plains, Dripstone Caves, Plateaus |
@@ -111,11 +130,11 @@ Each dragon's nest is a structure that generates naturally in the world. Nests c
 | Nether | Nether | All Nether biomes |
 | Sculk | Overworld *(underground)* | Deep Dark only |
 | Skeleton | Nether | All Nether biomes |
-| Storm | — | No natural nest |
+| Storm | — | No natural nest, Creative Mode only |
 | Sunlight | Overworld | Desert and Desert Hills |
 | Terra | Overworld | Mesa / Badlands |
 | Water | Overworld | Ocean, Swamp |
-| Wither | — | No natural nest |
+| Wither | — | No natural nest, Creative Mode only |
 | Zombie | Nether | All Nether biomes |
 
 ---
@@ -153,7 +172,10 @@ The sky dragon. Its levitation breath is unlike any other in the mod: rather tha
 | Variants | Female · Male *(no rare variant)* |
 | Breath | **Dark** |
 | Sword damage | 7 |
-| Nest | No natural nest |
+| Egg | Creative Mode or `/give` command only |
+
+> [!WARNING]
+> The Dark Dragon egg has no natural nest and cannot be obtained through egg transformation. It is only available in Creative Mode or via the command `/give @s dragonmountsplus:dark_dragon_egg`.
 
 The shadow dragon. Its breath is one of the most well-rounded in the mod: it deals damage, spreads fire, and slows enemies all at once.
 
@@ -329,7 +351,10 @@ The undead bone dragon. No breath weapon, no scales to craft with, but hugely po
 | Variants | Female · Male · Rare |
 | Breath | **Air** |
 | Sword damage | 7 |
-| Nest | No natural nest |
+| Egg | Creative Mode or `/give` command only |
+
+> [!WARNING]
+> The Storm Dragon egg has no natural nest and cannot be obtained through egg transformation. It is only available in Creative Mode or via the command `/give @s dragonmountsplus:storm_dragon_egg`.
 
 The storm dragon. Its breath deals the **lowest damage in the mod** (5 vs. 15 for others), but launches enemies with brutal knockback. Perfect for sending enemies off cliffs or breaking up clusters.
 
@@ -400,7 +425,10 @@ The **only truly amphibious dragon**. Swims 33% faster than any other dragon, ma
 | Combat priority | **Maximum**, attacks without delay |
 | Locomotion | **Ground-based**, walks, does not fly |
 | Scales | None |
-| Nest | No natural nest |
+| Egg | Creative Mode or `/give` command only |
+
+> [!WARNING]
+> The Wither Dragon egg has no natural nest and cannot be obtained through egg transformation. It is only available in Creative Mode or via the command `/give @s dragonmountsplus:wither_dragon_egg`.
 
 The most **mechanically distinct** dragon in the mod. It is the only dragon that:
 
