@@ -99,6 +99,18 @@ Dragon dies  →  Core + Gems drop  →  place Core  →  use Gems  →  Hatchli
 - Use **arrow keys** to steer while airborne.
 - Open the dragon's **inventory** while riding to manage its equipment.
 
+## Dragon Inventory
+
+<img src="images/dragon_slots.png" width="320" style="image-rendering: pixelated;">
+
+Each dragon has **3 equipment slots** on the left panel and **18 storage slots** on the right (only accessible when a Chest is equipped).
+
+| Slot | Item | Effect |
+|------|------|--------|
+| 1 | Saddle | Required to mount and ride |
+| 2 | Dragon Armor | Reduces incoming damage |
+| 3 | Chest | Unlocks 18 storage slots |
+
 ---
 
 ## Breath Weapons
@@ -152,6 +164,10 @@ Each dragon's nest is a structure that generates naturally in the world. Nests c
 
 ### Aether Dragon
 
+<img src="images/dragon_aether_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_aether_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_aether_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
+
 <img src="images/egg_aether.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_aether.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_aether.png" width="48" style="image-rendering: pixelated;">
 
 *Egg · Scales · Sword*
@@ -169,6 +185,10 @@ The sky dragon. Its levitation breath is unlike any other in the mod: rather tha
 ---
 
 ### Dark Dragon
+
+<img src="images/dragon_dark_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_dark_male.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male*
 
 <img src="images/egg_dark.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_dark.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_dark.png" width="48" style="image-rendering: pixelated;">
 
@@ -190,6 +210,10 @@ The shadow dragon. Its breath is one of the most well-rounded in the mod: it dea
 
 ### Enchant Dragon
 
+<img src="images/dragon_enchant_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_enchant_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_enchant_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
+
 <img src="images/egg_enchant.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_enchant.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_enchant.png" width="48" style="image-rendering: pixelated;">
 
 *Egg · Scales · Sword*
@@ -206,6 +230,10 @@ Inspired by enchanting tables. Deep purples and shimmering highlights. The rare 
 ---
 
 ### Ender Dragon
+
+<img src="images/dragon_ender_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_ender_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_ender_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
 
 <img src="images/egg_ender.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_ender.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_ender.png" width="48" style="image-rendering: pixelated;">
 
@@ -224,6 +252,10 @@ The only dragon whose egg comes from the base game. Defeat the Ender Dragon, the
 
 ### Fire Dragon
 
+<img src="images/dragon_fire_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_fire_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_fire_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
+
 <img src="images/egg_fire.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_fire.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_fire.png" width="48" style="image-rendering: pixelated;">
 
 *Egg · Scales · Sword*
@@ -240,6 +272,10 @@ The classic. The most iconic dragon in the mod. Reliable, direct fire breath: so
 ---
 
 ### Forest Dragon
+
+<img src="images/dragon_forest_forest.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_forest_taiga.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_forest_dry.png" width="200" style="image-rendering: pixelated;">
+
+*Forest · Taiga · Dry*
 
 <img src="images/egg_forest.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_forest.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_forest.png" width="48" style="image-rendering: pixelated;">
 
@@ -264,6 +300,10 @@ The most unique variant system in the mod. Instead of male/female, the Forest Dr
 
 ### Ice Dragon
 
+<img src="images/dragon_ice_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_ice_male.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male*
+
 <img src="images/egg_ice.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_ice.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_ice.png" width="48" style="image-rendering: pixelated;">
 
 *Egg · Scales · Sword*
@@ -280,6 +320,10 @@ Its breath **converts water into ice** on contact. Useful for building paths ove
 ---
 
 ### Moonlight Dragon
+
+<img src="images/dragon_moonlight_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_moonlight_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_moonlight_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
 
 <img src="images/egg_moonlight.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_moonlight.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_moonlight.png" width="48" style="image-rendering: pixelated;">
 
@@ -298,6 +342,10 @@ The night dragon. Dark coloring with glimmers that shine in darkness. Shares the
 
 ### Nether Dragon
 
+<img src="images/dragon_nether_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_nether_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_nether_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
+
 <img src="images/egg_nether.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_nether.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_nether.png" width="48" style="image-rendering: pixelated;">
 
 *Egg · Scales · Sword*
@@ -314,6 +362,10 @@ The most terrain-destructive dragon. Its breath has the **largest radius in the 
 ---
 
 ### Sculk Dragon
+
+<img src="images/dragon_sculk_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_sculk_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_sculk_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
 
 <img src="images/egg_sculk.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_sculk.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_sculk.png" width="48" style="image-rendering: pixelated;">
 
@@ -332,6 +384,10 @@ From the Deep Dark. Dark aesthetic with blue sculk accents. Shares the Wither br
 
 ### Skeleton Dragon
 
+<img src="images/dragon_skeleton_skeleton.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_skeleton_bogged.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_skeleton_stray.png" width="200" style="image-rendering: pixelated;">
+
+*Skeleton · Bogged · Stray*
+
 <img src="images/egg_skeleton.png" width="48" style="image-rendering: pixelated;">
 
 *Egg only*
@@ -348,6 +404,10 @@ The undead bone dragon. No breath weapon, no scales to craft with, but hugely po
 ---
 
 ### Storm Dragon
+
+<img src="images/dragon_storm_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_storm_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_storm_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
 
 <img src="images/egg_storm.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_storm.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_storm.png" width="48" style="image-rendering: pixelated;">
 
@@ -369,6 +429,10 @@ The storm dragon. Its breath deals the **lowest damage in the mod** (5 vs. 15 fo
 
 ### Sunlight Dragon
 
+<img src="images/dragon_sunlight_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_sunlight_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_sunlight_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
+
 <img src="images/egg_sunlight.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_sunlight.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_sunlight.png" width="48" style="image-rendering: pixelated;">
 
 *Egg · Scales · Sword*
@@ -385,6 +449,10 @@ The sun dragon. Golden and radiant. Mechanically identical to the Fire Dragon in
 ---
 
 ### Terra Dragon
+
+<img src="images/dragon_terra_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_terra_male.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male*
 
 <img src="images/egg_terra.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_terra.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_terra.png" width="48" style="image-rendering: pixelated;">
 
@@ -403,6 +471,10 @@ The earth dragon. Earthy browns and deep tones. Shares fire breath with several 
 
 ### Water Dragon
 
+<img src="images/dragon_water_female.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_water_male.png" width="200" style="image-rendering: pixelated;"> <img src="images/dragon_water_rare.png" width="200" style="image-rendering: pixelated;">
+
+*Female · Male · Rare*
+
 <img src="images/egg_water.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_water.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_water.png" width="48" style="image-rendering: pixelated;">
 
 *Egg · Scales · Sword*
@@ -420,6 +492,8 @@ The **only truly amphibious dragon**. Swims 33% faster than any other dragon, ma
 ---
 
 ### Wither Dragon
+
+<img src="images/dragon_wither.png" width="200" style="image-rendering: pixelated;">
 
 <img src="images/egg_wither.png" width="48" style="image-rendering: pixelated;">
 
@@ -449,6 +523,8 @@ The definitive close-combat dragon.
 ---
 
 ### Zombie Dragon
+
+<img src="images/dragon_zombie.png" width="200" style="image-rendering: pixelated;">
 
 <img src="images/egg_zombie.png" width="48" style="image-rendering: pixelated;"> <img src="images/scales_zombie.png" width="48" style="image-rendering: pixelated;"> <img src="images/sword_zombie.png" width="48" style="image-rendering: pixelated;">
 
